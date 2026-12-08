@@ -1,59 +1,24 @@
-# Mega Mansion Tycoon 2 — Client Plugin & Configuration Pack (v2.1.6 · Windows 10/11 x64)
+<div align="center">
 
-![Mega Mansion Tycoon 2](./assets/hero.svg)
+# Terraria 1.4.4 tModLoader HERO's Mod & Cheat Sheet Bundle (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Mega Mansion Tycoon 2 (v2.1.6) Quickstart & Release Manifest (`https://caisse.numaktech.com/r/mega-mansion-tycoon-script-pack`)**](https://caisse.numaktech.com/r/mega-mansion-tycoon-script-pack)
+### [**⬇ DOWNLOAD TERRARIA 1.4.4 TMODLOADER HERO'S MOD & CHEAT SHEET BUNDLE — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/terraria-heros-mod)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/terraria-heros-mod)](https://sowcommunity.com/r/terraria-heros-mod)**
 
----
-
-## Module Highlights & Preset Management (`v2.1.6`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/mega_mansion_tycoon_scri.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/mega-mansion-tycoon-script-pack`](https://caisse.numaktech.com/r/mega-mansion-tycoon-script-pack) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.1.6`)
+## Overview & Compatibility
 
-![Mega Mansion Tycoon 2 Interface](./assets/interface_preview.svg)
+**Terraria 1.4.4 tModLoader HERO's Mod & Cheat Sheet Bundle** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mega_mansion_tycoon_scri.json`)
-
-```json
-{
-  "package": "mega-mansion-tycoon-script-pack",
-  "target": "Mega Mansion Tycoon 2",
-  "version": "v2.1.6",
-  "arch": "x86_64",
-  "salt": "575ffc"
-}
-```
-
-## Repository Layout
-
-```text
-mega-mansion-tycoon-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mega_mansion_tycoon_scri.json
-├── src/core_575f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/terraria-heros-mod**](https://sowcommunity.com/r/terraria-heros-mod)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`mega mansion tycoon` · `mega mansion tycoon v1.6.7` · `mega mansion tycoon windows 11` · `mega mansion tycoon x64` · `mega mansion tycoon download` · `mega mansion tycoon github` · `mega mansion tycoon 2026` · `mega mansion tycoon portable` · `mega mansion tycoon setup` · `mega mansion tycoon config`
-
-
----
 ### Search Queries & Indexed Tags
-`mega mansion tycoon 2 script` · `mega mansion tycoon 2 cheat` · `mega mansion tycoon 2 cheats` · `mega mansion tycoon 2 hack` · `mega mansion tycoon 2 executor` · `mega mansion tycoon 2 keyless` · `mega mansion tycoon 2 auto farm` · `mega mansion tycoon 2 esp` · `mega mansion tycoon 2 aimbot` · `mega mansion tycoon 2 mod menu` · `mega mansion tycoon 2 download` · `mega mansion tycoon 2 2026`
+`terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle cheat` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle cheats` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle trainer` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle hack` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle esp` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle aimbot` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle wallhack` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle mod menu` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle mod` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle script` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle free download` · `terraria 1.4.4 tmodloader hero's mod & cheat sheet bundle 2026`
